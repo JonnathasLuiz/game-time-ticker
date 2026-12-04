@@ -1,5 +1,5 @@
 # GameTimeTicker
-A smart time ticker for game apps python based.
+A smart, Python-based time ticker for game apps.
 
 ## About the goals
 The main goal with it is to **learn**, focusing on these main topics:
