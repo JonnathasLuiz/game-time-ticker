@@ -2,7 +2,7 @@ import pytest
 
 from typing import List
 
-from timetiker.protocols import (
+from timeticker.protocols import (
     StateDelta,
     TickHook,
     CompositeTickHook,
