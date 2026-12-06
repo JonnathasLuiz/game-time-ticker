@@ -1,4 +1,4 @@
-# GameTimeTicker
+# TimeTicker
 A smart, Python-based time ticker for game apps.
 
 ## About the goals
