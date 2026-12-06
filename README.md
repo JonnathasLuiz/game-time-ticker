@@ -16,7 +16,7 @@ Siga os passos abaixo após clonar o repositório para preparar o ambiente e exe
 
 ### 1. Clonar o repositório
 ```bash
-git clone <URL_DO_SEU_REPOSITORIO>
+git clone <URL_DO_REPOSITORIO>
 cd game-time-ticker
 ```
 
